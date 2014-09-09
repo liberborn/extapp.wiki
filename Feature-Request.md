@@ -1,0 +1,1 @@
+Q: Please, add dependency search feature. It's necessary to create a custom extjs build. Now it can build only user-namespace scripts (without manual namespace mappings) and I doesn't see a possibility to build an application with library from ext, sencha-core and, for example, ext-charts package sources. Or I missed something?
